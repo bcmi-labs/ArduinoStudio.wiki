@@ -2,7 +2,7 @@ Welcome to the ArduinoStudio wiki! Here are some resources to help you get start
 
 ### Prerequisites
 
-* Mac OSX
+* [Mac OSX](https://github.com/arduino-org/ArduinoStudio/wiki/Mac-OSX-prerequisites)
 * Linux
 * Windows
 

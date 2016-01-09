@@ -13,6 +13,6 @@ then create a custom work folder and clone into it the three main repositories o
 
 ```
 $ git clone --recursive https://github.com/arduino-org/ArduinoStudio.git
-$ git clone https://github.com/arduino-org/brackets-shell.git
+$ git clone https://github.com/arduino-org/brackets-shell.git -b master
 $ git clone https://github.com/arduino-org/brackets-arduino.git
 ```

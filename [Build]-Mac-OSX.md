@@ -34,8 +34,15 @@ $BRACKETS_SHELL_FOLDER/installer/staging/mac/ArduinoStudio.app
 
 If something goes wrong or if you just want to, you can always start from scratch by following these simple steps :+1: 
 
-* Clean ArduinoStudio build
+* Clean **ArduinoStudio** build :
 ```
-code
+$ cd ArduinoStudio/
+$ grunt clean
 ```
-* Clean brackets shell build
+* Clean **brackets-shell** build : 
+```
+$ grunt clean
+$ grunt cef-clean
+$ grunt node-clean
+$ rm -rf node_modules
+```

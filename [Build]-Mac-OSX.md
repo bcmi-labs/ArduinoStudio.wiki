@@ -32,7 +32,7 @@ $BRACKETS_SHELL_FOLDER/installer/staging/mac/ArduinoStudio.app
 
 ### How to clean
 
-If something goes wrong or if you just want to, you can always start from scratch by following these simple steps :+1: 
+If something goes wrong or if you just want to, you can always start from scratch by following these simple steps :
 
 * Clean **ArduinoStudio** build :
 ```

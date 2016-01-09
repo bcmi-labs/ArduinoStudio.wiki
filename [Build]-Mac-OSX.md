@@ -10,7 +10,7 @@ $ cp -r node_modules/grunt-contrib-jasmine .grunt
 $ grunt build
 ```
 
-and please sure you don't get any error during the whole process. Then switch to the **brackets-shell** folder :
+and please sure you don't get any error during the whole process since this is the first code assembly you will be needing in the next step. Once done, switch to the **brackets-shell** folder :
 
 ```
 cd ../brackets-shell
@@ -31,3 +31,11 @@ $BRACKETS_SHELL_FOLDER/installer/staging/mac/ArduinoStudio.app
 ```
 
 ### How to clean
+
+If something goes wrong or if you just want to, you can always start from scratch by following these simple steps :+1: 
+
+* Clean ArduinoStudio build
+```
+code
+```
+* Clean brackets shell build

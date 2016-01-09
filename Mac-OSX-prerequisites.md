@@ -8,3 +8,11 @@ and once extracted in your favourite folder, insert it in your system PATH by ed
 NODE_PATH=<path-to-node-binaries>
 export PATH=${NODE_PATH}/bin:$PATH
 ```
+
+then create a custom work folder and clone into it the three main repositories of ArduinoStudio :+1: 
+
+```
+$ git clone --recursive https://github.com/arduino-org/ArduinoStudio.git
+$ git clone https://github.com/arduino-org/brackets-shell.git
+$ git clone https://github.com/arduino-org/brackets-arduino.git
+```

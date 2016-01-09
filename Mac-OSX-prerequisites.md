@@ -9,6 +9,13 @@ NODE_PATH=<path-to-node-binaries>
 export PATH=${NODE_PATH}/bin:$PATH
 ```
 
+you now have to install **globally** in your system two required node.js modules by means of the **npm** tool. So, run :
+
+```
+$ npm install -g grunt
+$ npm install -g grunt-cli
+```
+
 then create a custom work folder and clone into it the three main repositories of ArduinoStudio :
 
 ```
@@ -16,3 +23,5 @@ $ git clone --recursive https://github.com/arduino-org/ArduinoStudio.git
 $ git clone https://github.com/arduino-org/brackets-shell.git -b master
 $ git clone https://github.com/arduino-org/brackets-arduino.git
 ```
+
+and you're done ! The preliminary steps are over !

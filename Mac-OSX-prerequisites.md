@@ -9,7 +9,7 @@ NODE_PATH=<path-to-node-binaries>
 export PATH=${NODE_PATH}/bin:$PATH
 ```
 
-then create a custom work folder and clone into it the three main repositories of ArduinoStudio :+1: 
+then create a custom work folder and clone into it the three main repositories of ArduinoStudio :
 
 ```
 $ git clone --recursive https://github.com/arduino-org/ArduinoStudio.git

@@ -8,6 +8,6 @@ Welcome to the ArduinoStudio wiki! Here are some resources to help you get start
 
 ### How to build ArduinoStudio
 
-* Mac OSX
+* [Mac OSX](https://github.com/arduino-org/ArduinoStudio/wiki/%5BBuild%5D-Mac-OSX)
 * Linux
 * Windows

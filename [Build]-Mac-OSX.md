@@ -36,6 +36,23 @@ At this point, you just miss the final piece to complete the whole process. This
 $ cd $WORK_FOLDER
 ``` 
 
+then download the script here and grant it execution permissions with 
+
+```
+$ chmod +x arduino_brackets_ext.sh
+```
+
+and then run it with
+
+```
+./arduino_brackets_ext.sh
+```
+
+at the end of the whole process, a compressed **ZIP** will be generated in the very same folder and named as :+1: 
+
+**ArduinoStudioExt-$ext_version-mac32.zip**
+
+where **$ext_version** is the current version of the extension itself, which is usually "tuned" to the ones of **ArduinoStudio** and **brackets-shell**.
 
 ### How to clean
 

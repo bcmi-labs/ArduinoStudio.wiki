@@ -50,7 +50,9 @@ and then run it with
 
 at the end of the whole process, a compressed **ZIP** will be generated in the very same folder and named as :
 
-**ArduinoStudioExt-X.Y.Z.-mac32.zip**
+```
+ArduinoStudioExt-X.Y.Z.-mac32.zip
+```
 
 where **X.Y.Z.** is the current version of the extension itself, which is usually "tuned" to the ones of **ArduinoStudio** and **brackets-shell**. It's now time to put together all the "puzzle pieces" so, run from shell these commands :+1: 
 

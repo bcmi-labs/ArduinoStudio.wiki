@@ -50,9 +50,21 @@ and then run it with
 
 at the end of the whole process, a compressed **ZIP** will be generated in the very same folder and named as :
 
-**ArduinoStudioExt-$ext_version-mac32.zip**
+**ArduinoStudioExt-X.Y.Z.-mac32.zip**
 
-where **$ext_version** is the current version of the extension itself, which is usually "tuned" to the ones of **ArduinoStudio** and **brackets-shell**.
+where **X.Y.Z.** is the current version of the extension itself, which is usually "tuned" to the ones of **ArduinoStudio** and **brackets-shell**. It's now time to put together all the "puzzle pieces" so, run from shell these commands :+1: 
+
+```
+$ unzip ArduinoStudioExt-X.Y.Z.-mac32.zip -d brackets-shell/installer/staging/ArduinoStudio.app/www/extensions/default
+```
+
+will extract the freshly built extensions in the default extesions folder of the main app skeleton. At the end, just move the complete bundle into the main **Applications** folder with :+1: 
+
+```
+$ sudo mv brackets-shell/installer/staging/ArduinoStudio.app /Applications
+```
+
+create a symbolic link in your OSX desktop dock dragging the application on it and then run it ! Congratulations, you're now ready to deploy software with ArduinoStudio !
 
 ### How to clean
 

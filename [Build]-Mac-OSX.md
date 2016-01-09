@@ -41,7 +41,7 @@ $ grunt clean
 ```
 * Clean **brackets-shell** build : 
 ```
-$ cd brackest-shell/
+$ cd brackets-shell/
 $ grunt clean
 $ grunt cef-clean
 $ grunt node-clean

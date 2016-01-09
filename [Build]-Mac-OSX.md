@@ -48,7 +48,7 @@ and then run it with
 ./arduino_brackets_ext.sh
 ```
 
-at the end of the whole process, a compressed **ZIP** will be generated in the very same folder and named as :+1: 
+at the end of the whole process, a compressed **ZIP** will be generated in the very same folder and named as :
 
 **ArduinoStudioExt-$ext_version-mac32.zip**
 

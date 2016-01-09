@@ -30,6 +30,13 @@ once the build has finished, you will find the skeleton of your new **.app** in 
 $BRACKETS_SHELL_FOLDER/installer/staging/mac/ArduinoStudio.app
 ```
 
+At this point, you just miss the final piece to complete the whole process. This last one is the [ArduinoStudio Extension](https://github.com/arduino-org/brackets-arduino.git) and you will easily build it by means of a BASH shell [script](https://gist.github.com/artynet/77c76cab3a45725b3b9e) which will take care of everything needed (toolchains, additional tools and so on). So, switch back to the main work folder with :
+
+```
+$ cd $WORK_FOLDER
+``` 
+
+
 ### How to clean
 
 If something goes wrong or if you just want to, you can always start from scratch by following these simple steps :
